@@ -1,103 +1,88 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Isaac X. Emmons | Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Isaac X. Emmons</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Portfolio website for Isaac X. Emmons, an information science student in Boulder, Colorado. The home page opens with an intro, a line-art cassette tape whose reels turn, his focus areas and two featured projects, styled as a retro cassette-futurism terminal in pale blue on near-black. The site also has a projects archive, a resume page, and a dossier page for each project. Also known as a personal site, student portfolio, online resume or retro UI site.">
+<meta name="description" content="Isaac X. Emmons is an information scientist in Boulder, CO who connects research, interaction design and programming.">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/site.css">
 
-<nav class="menubar" aria-label="Main">
-  <span class="brand">IXE.EXE</span>
-  <a class="btn" href="#welcome">Welcome</a>
-  <a class="btn" href="#about">About</a>
-  <a class="btn" href="#resume">Resume</a>
-  <a class="btn" href="#projects">Projects</a>
-</nav>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap" data-page="home" data-nav="home">
+  <header class="site-header" id="site-header"></header>
 
-<!-- 1. WELCOME -->
-<section id="welcome" class="screen tall">
-  <div class="window">
-    <div class="titlebar"><span>Welcome</span><span class="ctl" aria-hidden="true"><span>_</span><span>&#9633;</span><span>x</span></span></div>
-    <div class="content">
-      <div class="inset">
-        <h1 class="cursor">Isaac X. Emmons</h1>
-        <p class="subtitle">Information Science Student</p>
-        <p class="subtitle">Aspiring Clinical Informaticist</p>
-        <p>Scroll down or pick a button below to start.</p>
-      </div>
-      <div class="actions">
-        <a class="btn" href="#about">About me</a>
-        <a class="btn" href="#resume">Resume</a>
-        <a class="btn" href="#projects">Projects</a>
-      </div>
-    </div>
-  </div>
-</section>
+  <main id="main">
+    <div class="kicker label"><span>01 // The intro</span><span>Side A</span></div>
 
-<!-- 2. ABOUT ME -->
-<section id="about" class="screen">
-  <div class="window">
-    <div class="titlebar"><span>About Me</span><span class="ctl" aria-hidden="true"><span>_</span><span>&#9633;</span><span>x</span></span></div>
-    <div class="content">
-      <div class="inset about-text">
-        <p>My goal is to design and evaluate the information and data storage systems that clinicians rely on to care for patients. Growing up surrounded by healthcare professionals, I always heard about electronic record systems not being made with understanding of how the technologies are being used, resulting in frustrating and inefficient databases. I want to use my background in information science to bridge this gap between technology and the people using it to save lives. </p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 3. RESUME -->
-<section id="resume" class="screen">
-  <div class="window">
-    <div class="titlebar"><span>Resume</span><span class="ctl" aria-hidden="true"><span>_</span><span>&#9633;</span><span>x</span></span></div>
-    <div class="content">
-      <div class="actions" style="margin-top:0; margin-bottom:14px;">
-        <a class="btn" href="assets/Emmons_Isaac_Resume.pdf" download>Download PDF</a>
-        <a class="btn" href="assets/Emmons_Isaac_Resume.pdf" target="_blank" rel="noopener">Open in new tab</a>
-      </div>
-      <div class="inset resume-frame">
-        <img src="assets/resume.png" alt="Resume of Isaac X. Emmons, one page">
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- 4. PROJECTS -->
-<section id="projects" class="screen">
-  <div class="window">
-    <div class="titlebar"><span>Projects</span><span class="ctl" aria-hidden="true"><span>_</span><span>&#9633;</span><span>x</span></span></div>
-    <div class="content">
-      <div class="project-list">
-
-        <div class="inset project-card">
-          <div class="placeholder"> Summit your mountain! </div>
-          <div>
-            <h3>Anxiety Shredder</h3>
-            <p>Software for practicing exposure therapy for school-related anxiety, built with counselors and parents involved.</p>
-            <a class="btn" href="projects/anxiety-shredder.html">Open project</a>
-          </div>
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="hero-copy">
+        <h1 class="hero-name" id="hero-name"><span>Isaac X.</span> <span>Emmons</span></h1>
+        <p class="lede">Seeing the person behind each data point.</p>
+        <p class="blurb">I connect research, interaction design, and programming to make complex things feel natural.</p>
+        <div class="actions">
+          <a class="btn" href="projects.html"><span class="prompt" aria-hidden="true">&gt;</span> Explore my projects</a>
+          <a class="textlink" href="resume.html">View resume -&gt;</a>
         </div>
-
-        <div class="inset project-card">
-          <div class="placeholder"> Feed your habits! </div>
-          <div>
-            <h3>Aquarium Habit Tracker</h3>
-            <p>A habit tracker designed to feel fun and rewarding, from user research to a high-fidelity prototype.</p>
-            <a class="btn" href="projects/aquarium-habit-tracker.html">Open project</a>
-          </div>
-        </div>
-
       </div>
-    </div>
-  </div>
-</section>
 
-<p class="footer">&copy; Isaac X. Emmons</p>
+      <figure class="deck" aria-label="Line drawing of a cassette tape whose reels turn slowly">
+        <figcaption class="label">IXE-01 // Ideas in rotation</figcaption>
+<svg class="cassette" viewBox="40 40 1330 680" aria-hidden="true" focusable="false">
+<g class="side"><polygon points="1320,105 1320,615 1355,653 1355,143"/><polygon points="105,668 1268,668 1303,706 140,706"/><polygon points="1268,668 1320,615 1355,653 1303,706"/><polygon points="1268,52 1320,105 1355,143 1303,90"/></g>
+<g class="k-line"><path d="M1338 175L1348 185M1338 215L1348 225M1338 255L1348 265M1338 295L1348 305M1338 335L1348 345M1338 375L1348 385M1338 415L1348 425M1338 455L1348 465M1338 495L1348 505M1338 535L1348 545M170 687H1290"/></g>
+<polygon class="body k-edge" points="105,52 1268,52 1320,105 1320,615 1268,668 105,668 52,615 52,105"/>
+<polygon class="k-line" points="119,74 1254,74 1298,118 1298,602 1254,646 119,646 74,602 74,118"/>
+<g transform="translate(110 110)"><circle r="18" class="k-mid scr"/><circle r="11" class="k-line"/><path class="k-mid" d="M-7 7L7 -7"/></g>
+<g transform="translate(1262 110)"><circle r="18" class="k-mid scr"/><circle r="11" class="k-line"/><path class="k-mid" d="M-7 7L7 -7"/></g>
+<g transform="translate(110 607)"><circle r="18" class="k-mid scr"/><circle r="11" class="k-line"/><path class="k-mid" d="M-7 7L7 -7"/></g>
+<g transform="translate(1262 607)"><circle r="18" class="k-mid scr"/><circle r="11" class="k-line"/><path class="k-mid" d="M-7 7L7 -7"/></g>
+<polygon class="panel k-mid" points="205,115 1165,115 1235,180 1235,452 1188,500 192,500 135,452 135,182"/>
+<polygon class="k-line" points="215,129 1155,129 1221,190 1221,445 1180,486 200,486 149,445 149,192"/>
+<path class="k-mid" d="M170 208L232 158M170 208V430L205 460M1210 208L1148 158M1210 208V430L1175 460"/>
+<path class="k-line" d="M165 92H295M316 90H425M905 90H940M952 90H1058M1080 92H1200M165 635H200M232 622H315M232 631H315M1055 622H1135M1055 631H1135M1170 635H1205M288 135H340M1028 135H1080M300 128V142M328 128V142M1040 128V142M1068 128V142"/>
+<rect class="dark k-mid" x="515" y="78" width="338" height="32"/><path class="k-line" d="M535 90H600M612 90H620M750 90H820M832 90H840M535 99H850" stroke-dasharray="14 7"/>
+<rect class="k-line" x="90" y="203" width="28" height="207"/><path class="k-mid" d="M97 235H111"/><path class="k-mid" d="M97 247H111"/><path class="k-mid" d="M97 260H111"/><path class="k-mid" d="M97 272H111"/><path class="k-mid" d="M97 285H111"/><path class="k-mid" d="M97 297H111"/><path class="k-mid" d="M97 310H111"/><path class="k-mid" d="M97 322H111"/><path class="k-mid" d="M97 335H111"/><path class="k-mid" d="M97 347H111"/><path class="k-mid" d="M97 360H111"/><path class="k-mid" d="M97 372H111"/>
+<rect class="k-line" x="1252" y="203" width="28" height="207"/><path class="k-mid" d="M1259 235H1273"/><path class="k-mid" d="M1259 247H1273"/><path class="k-mid" d="M1259 260H1273"/><path class="k-mid" d="M1259 272H1273"/><path class="k-mid" d="M1259 285H1273"/><path class="k-mid" d="M1259 297H1273"/><path class="k-mid" d="M1259 310H1273"/><path class="k-mid" d="M1259 322H1273"/><path class="k-mid" d="M1259 335H1273"/><path class="k-mid" d="M1259 347H1273"/><path class="k-mid" d="M1259 360H1273"/><path class="k-mid" d="M1259 372H1273"/>
+<g transform="translate(437 335)"><circle r="181" class="k-edge pk"/><circle r="172" class="k-line"/><circle r="165" class="k-line"/><circle r="158" class="k-line"/><circle r="151" class="k-line"/><circle r="136" class="k-edge ring"/><circle r="129" class="k-line"/></g>
+<g transform="translate(927 335)"><circle r="181" class="k-edge pk"/><circle r="172" class="k-line"/><circle r="165" class="k-line"/><circle r="158" class="k-line"/><circle r="151" class="k-line"/><circle r="136" class="k-edge ring"/><circle r="129" class="k-line"/></g>
+<rect class="panel k-mid" x="640" y="126" width="85" height="46"/><path class="k-line" d="M655 139H710M655 149H700M655 159H708"/>
+<rect class="k-mid" x="625" y="208" width="113" height="187" fill="none"/><rect class="k-line" x="637" y="222" width="89" height="161"/>
+<path class="k-line" d="M655 240H710M655 251H700M655 346H710M655 358H702M655 369H710"/><rect class="dark k-mid" x="645" y="275" width="73" height="55"/>
+<path class="k-mid" d="M655 288V316M662.4 288V316M669.8 288V316M677.2 288V316M684.6 288V316M692 288V316M699.4 288V316M706.8 288V316M714.2 288V316"/>
+<g transform="translate(683 457)"><circle r="13" class="k-mid"/><path class="k-mid" d="M-6 0H6M0 -6V6"/></g><path class="k-mid" d="M595 470H611M603 462V478M755 470H771M763 462V478M632 435H734"/>
+<path class="tape-edge" d="M262 345V478Q262 546 198 546Q172 546 172 568Q172 590 198 590H1168Q1194 590 1194 568Q1194 546 1168 546Q1100 546 1100 478V345"/><path class="tape-core" d="M262 345V478Q262 546 198 546Q172 546 172 568Q172 590 198 590H1168Q1194 590 1194 568Q1194 546 1168 546Q1100 546 1100 478V345"/>
+<g transform="translate(198 568)"><circle r="21" class="k-edge pin"/><circle r="5" class="dot"/></g>
+<g transform="translate(1168 568)"><circle r="21" class="k-edge pin"/><circle r="5" class="dot"/></g>
+<polygon class="panel k-mid" points="400,497 965,497 1027,648 342,648"/><polygon class="k-line" points="420,512 945,512 990,633 372,633"/>
+<path class="k-line" d="M452 540H515V560H470M912 540H850V560H895M147 503h30v18h-30zM1190 503h30v18h-30zM310 562h25v23h-25zM1030 562h27v23h-27z"/>
+<rect class="panel k-mid" x="628" y="538" width="114" height="47" rx="9"/><rect class="k-line" x="655" y="524" width="60" height="14"/><path class="k-line" d="M645 553H725M645 563H715M645 573H725"/>
+<g transform="translate(535 601)"><circle r="18" class="k-mid pin"/><circle r="8" class="k-line"/></g>
+<g transform="translate(832 601)"><circle r="18" class="k-mid pin"/><circle r="8" class="k-line"/></g>
+<rect class="dark k-mid" x="412" y="602" width="73" height="30"/><rect class="dark k-mid" x="882" y="602" width="73" height="30"/><rect class="dark k-mid" x="613" y="603" width="142" height="34"/><path class="k-line" d="M630 620H650M718 620H738"/>
+<g class="wheel wheel-l" style="transform-origin:437px 335px"><g transform="translate(437 335)"><circle r="128" class="disc"/><path class="wedge" d="M25.5 115.2A118 118 0 0 1 -25.5 115.2L-13.9 62.5A64 64 0 0 0 13.9 62.5Z"/><path class="wedge" d="M-63.4 99.5A118 118 0 0 1 -99.5 63.4L-54 34.4A64 64 0 0 0 -34.4 54Z"/><path class="wedge" d="M-115.2 25.5A118 118 0 0 1 -115.2 -25.5L-62.5 -13.9A64 64 0 0 0 -62.5 13.9Z"/><path class="wedge" d="M-99.5 -63.4A118 118 0 0 1 -63.4 -99.5L-34.4 -54A64 64 0 0 0 -54 -34.4Z"/><path class="wedge" d="M-25.5 -115.2A118 118 0 0 1 25.5 -115.2L13.9 -62.5A64 64 0 0 0 -13.9 -62.5Z"/><path class="wedge" d="M63.4 -99.5A118 118 0 0 1 99.5 -63.4L54 -34.4A64 64 0 0 0 34.4 -54Z"/><path class="wedge" d="M115.2 -25.5A118 118 0 0 1 115.2 25.5L62.5 13.9A64 64 0 0 0 62.5 -13.9Z"/><path class="wedge" d="M99.5 63.4A118 118 0 0 1 63.4 99.5L34.4 54A64 64 0 0 0 54 34.4Z"/><line class="k-mid" x1="-24.5" y1="59.1" x2="-45.9" y2="110.9"/><circle class="dot" cx="-47.5" cy="114.6" r="3.6"/><line class="k-mid" x1="-59.1" y1="24.5" x2="-110.9" y2="45.9"/><circle class="dot" cx="-114.6" cy="47.5" r="3.6"/><line class="k-mid" x1="-59.1" y1="-24.5" x2="-110.9" y2="-45.9"/><circle class="dot" cx="-114.6" cy="-47.5" r="3.6"/><line class="k-mid" x1="-24.5" y1="-59.1" x2="-45.9" y2="-110.9"/><circle class="dot" cx="-47.5" cy="-114.6" r="3.6"/><line class="k-mid" x1="24.5" y1="-59.1" x2="45.9" y2="-110.9"/><circle class="dot" cx="47.5" cy="-114.6" r="3.6"/><line class="k-mid" x1="59.1" y1="-24.5" x2="110.9" y2="-45.9"/><circle class="dot" cx="114.6" cy="-47.5" r="3.6"/><line class="k-mid" x1="59.1" y1="24.5" x2="110.9" y2="45.9"/><circle class="dot" cx="114.6" cy="47.5" r="3.6"/><line class="k-mid" x1="24.5" y1="59.1" x2="45.9" y2="110.9"/><circle class="dot" cx="47.5" cy="114.6" r="3.6"/><circle r="66" class="hub"/><polygon class="gear" points="39.2,-12 49.1,-9.5 49.1,9.5 39.2,12 30,28 32.8,37.7 16.3,47.3 9.2,39.9 -9.2,39.9 -16.3,47.3 -32.8,37.7 -30,28 -39.2,12 -49.1,9.5 -49.1,-9.5 -39.2,-12 -30,-28 -32.8,-37.7 -16.3,-47.3 -9.2,-39.9 9.2,-39.9 16.3,-47.3 32.8,-37.7 30,-28"/><circle r="26" class="hole"/><circle r="17" class="k-line"/><path class="k-mid" d="M-11 0H11M0 -11V11"/></g></g>
+<g class="wheel wheel-r" style="transform-origin:927px 335px"><g transform="translate(927 335)"><circle r="128" class="disc"/><path class="wedge" d="M25.5 115.2A118 118 0 0 1 -25.5 115.2L-13.9 62.5A64 64 0 0 0 13.9 62.5Z"/><path class="wedge" d="M-63.4 99.5A118 118 0 0 1 -99.5 63.4L-54 34.4A64 64 0 0 0 -34.4 54Z"/><path class="wedge" d="M-115.2 25.5A118 118 0 0 1 -115.2 -25.5L-62.5 -13.9A64 64 0 0 0 -62.5 13.9Z"/><path class="wedge" d="M-99.5 -63.4A118 118 0 0 1 -63.4 -99.5L-34.4 -54A64 64 0 0 0 -54 -34.4Z"/><path class="wedge" d="M-25.5 -115.2A118 118 0 0 1 25.5 -115.2L13.9 -62.5A64 64 0 0 0 -13.9 -62.5Z"/><path class="wedge" d="M63.4 -99.5A118 118 0 0 1 99.5 -63.4L54 -34.4A64 64 0 0 0 34.4 -54Z"/><path class="wedge" d="M115.2 -25.5A118 118 0 0 1 115.2 25.5L62.5 13.9A64 64 0 0 0 62.5 -13.9Z"/><path class="wedge" d="M99.5 63.4A118 118 0 0 1 63.4 99.5L34.4 54A64 64 0 0 0 54 34.4Z"/><line class="k-mid" x1="-24.5" y1="59.1" x2="-45.9" y2="110.9"/><circle class="dot" cx="-47.5" cy="114.6" r="3.6"/><line class="k-mid" x1="-59.1" y1="24.5" x2="-110.9" y2="45.9"/><circle class="dot" cx="-114.6" cy="47.5" r="3.6"/><line class="k-mid" x1="-59.1" y1="-24.5" x2="-110.9" y2="-45.9"/><circle class="dot" cx="-114.6" cy="-47.5" r="3.6"/><line class="k-mid" x1="-24.5" y1="-59.1" x2="-45.9" y2="-110.9"/><circle class="dot" cx="-47.5" cy="-114.6" r="3.6"/><line class="k-mid" x1="24.5" y1="-59.1" x2="45.9" y2="-110.9"/><circle class="dot" cx="47.5" cy="-114.6" r="3.6"/><line class="k-mid" x1="59.1" y1="-24.5" x2="110.9" y2="-45.9"/><circle class="dot" cx="114.6" cy="-47.5" r="3.6"/><line class="k-mid" x1="59.1" y1="24.5" x2="110.9" y2="45.9"/><circle class="dot" cx="114.6" cy="47.5" r="3.6"/><line class="k-mid" x1="24.5" y1="59.1" x2="45.9" y2="110.9"/><circle class="dot" cx="47.5" cy="114.6" r="3.6"/><circle r="66" class="hub"/><polygon class="gear" points="39.2,-12 49.1,-9.5 49.1,9.5 39.2,12 30,28 32.8,37.7 16.3,47.3 9.2,39.9 -9.2,39.9 -16.3,47.3 -32.8,37.7 -30,28 -39.2,12 -49.1,9.5 -49.1,-9.5 -39.2,-12 -30,-28 -32.8,-37.7 -16.3,-47.3 -9.2,-39.9 9.2,-39.9 16.3,-47.3 32.8,-37.7 30,-28"/><circle r="26" class="hole"/><circle r="17" class="k-line"/><path class="k-mid" d="M-11 0H11M0 -11V11"/></g></g>
+</svg>
+        <p class="deck-foot">Research <span aria-hidden="true">&rarr;</span> Design <span aria-hidden="true">&rarr;</span> Build</p>
+      </figure>
+    </section>
 
-</body>
-</html>
+    <section class="strip" aria-label="Current focus areas">
+      <p class="strip-label"><span>Current frequencies</span><b>Boulder // Colorado</b></p>
+      <ul class="strip-items"><li>Information science</li><li>Creative computing</li><li>Biological systems</li></ul>
+    </section>
+
+    <section aria-labelledby="rec-title">
+      <div class="sec-head">
+        <h2 id="rec-title">Selected recordings</h2>
+        <p class="label" id="home-count"></p>
+      </div>
+      <ol class="cards" id="home-cards"></ol>
+      <noscript><p class="label">Projects need JavaScript to list here. Open <a href="projects.html">the projects page</a> instead.</p></noscript>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+</div>
+<script src="assets/data.js"></script>
+<script src="assets/site.js"></script>
+
+</body></html>
